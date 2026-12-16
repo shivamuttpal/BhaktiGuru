@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /chat
+Disallow: /subscription
+Disallow: /payment-success
+
+Sitemap: https://bhaktiguru.in/sitemap.xml
